@@ -111,6 +111,3 @@ export const DOMAINS: DomainDefinition[] = [
 export function getDomainById(id: string): DomainDefinition | undefined {
   return DOMAINS.find((d) => d.id === id);
 }
-```[cite: 17, 18]
-
-Colle-le dans `src/data/domains.ts`, valide (`Commit changes`), attends la coche verte dans **Actions**, puis fais **Ctrl + Shift + R** sur le site[cite: 13, 18].
