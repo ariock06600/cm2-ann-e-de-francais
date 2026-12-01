@@ -113,8 +113,4 @@ export function getDomainById(id: string): DomainDefinition | undefined {
 }
 ```[cite: 17, 18]
 
-### Étapes rapides
-* Remplace le contenu de `src/data/domains.ts` sur GitHub par ce code et valide sur `main`[cite: 13, 18].
-* Attends la coche verte dans l'onglet **Actions**, puis fais **Ctrl + Shift + R** sur le site Plume CM2[cite: 13, 16].
-
-Est-ce que les 5 images des domaines s'affichent bien après ça, ou y a-t-il d'autres images ailleurs sur le site qui manquent encore ?
+Colle-le dans `src/data/domains.ts`, valide (`Commit changes`), attends la coche verte dans **Actions**, puis fais **Ctrl + Shift + R** sur le site[cite: 13, 18].
