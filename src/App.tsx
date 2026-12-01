@@ -242,8 +242,7 @@ export default function App() {
       <footer className="border-t border-[#E5E8E0] bg-white/70 mt-14">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#64748B]">
           <p>
-            <strong className="font-semibold text-[#18222F]">Plume CM2</strong> · Français
-            Cycle 3 &amp; sensibilisation au harcèlement scolaire · 100 % anonyme (stockage local uniquement).
+            <strong className="font-semibold text-[#18222F]">Plume CM2</strong> · créé par Pierre NdT
           </p>
           <div className="flex items-center gap-4 shrink-0">
             <button
