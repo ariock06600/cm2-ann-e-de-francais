@@ -1,4 +1,9 @@
 import type { DomainDefinition } from '../types/curriculum';
+import domainGrammaireImg from '../assets/images/domain_grammaire_1796100932387.jpg';
+import domainConjugaisonImg from '../assets/images/domain_conjugaison_1796100933873.jpg';
+import domainOrthographeImg from '../assets/images/domain_orthographe_1796100934243.jpg';
+import domainLexiqueImg from '../assets/images/domain_lexique_1796100935896.jpg';
+import domainLectureImg from '../assets/images/domain_lecture_1796100936072.jpg';
 
 export const DOMAINS: DomainDefinition[] = [
   {
@@ -8,7 +13,7 @@ export const DOMAINS: DomainDefinition[] = [
     subtitle: 'Classes grammaticales, fonctions et structure de la phrase',
     description:
       'Repère le groupe nominal, le sujet, les compléments d’objet et circonstanciels pour bâtir des phrases claires et précises.',
-    image: '/src/assets/images/domain_grammaire_1796100932387.jpg',
+    image: domainGrammaireImg,
     imageAlt:
       'Deux élèves de CM2 assemblant ensemble des blocs de construction de phrases sur un bureau lumineux',
     bubbleTailSide: 'left',
@@ -28,7 +33,7 @@ export const DOMAINS: DomainDefinition[] = [
     subtitle: 'Présent, futur, imparfait, passé composé, passé simple et plus-que-parfait',
     description:
       'Maîtrise tous les temps du programme de CM2 et les terminaisons des verbes pour raconter des histoires d’hier, d’aujourd’hui et de demain.',
-    image: '/src/assets/images/domain_conjugaison_1796100933873.jpg',
+    image: domainConjugaisonImg,
     imageAlt:
       'Trois amis de CM2 avançant ensemble sur un chemin du temps entre passé, présent et futur',
     bubbleTailSide: 'right',
@@ -48,7 +53,7 @@ export const DOMAINS: DomainDefinition[] = [
     subtitle: 'Orthographe lexicale, accords dans la phrase et homophones',
     description:
       'Déjoue les pièges des lettres muettes, des accords sujet-verbe, des adjectifs, de -é / -er et des homophones grammaticaux.',
-    image: '/src/assets/images/domain_orthographe_1796100934243.jpg',
+    image: domainOrthographeImg,
     imageAlt:
       'Un élève observant attentivement son cahier avec une loupe et un stylo plume entouré d’étoiles',
     bubbleTailSide: 'right',
@@ -68,7 +73,7 @@ export const DOMAINS: DomainDefinition[] = [
     subtitle: 'Synonymes, dérivation, dictionnaire, arbres-outils et champs lexicaux',
     description:
       'Enrichis ton vocabulaire grâce aux synonymes, familles de mots, dictionnaire, polysémie, étymologie et arbres-outils de rédaction.',
-    image: '/src/assets/images/domain_lexique_1796100935896.jpg',
+    image: domainLexiqueImg,
     imageAlt:
       'Deux camarades arrosant ensemble un arbre aux mots qui pousse depuis un dictionnaire ouvert',
     bubbleTailSide: 'left',
@@ -88,7 +93,7 @@ export const DOMAINS: DomainDefinition[] = [
     subtitle: 'Compréhension de récits, dialogues et rédaction bienveillante',
     description:
       'Comprends les émotions et l’implicite dans des récits de vie de classe, et apprends à rédiger des dialogues et messages respectueux.',
-    image: '/src/assets/images/domain_lecture_1796100936072.jpg',
+    image: domainLectureImg,
     imageAlt:
       'Trois élèves assis sur des coussins dans une bibliothèque scolaire lisant un livre ensemble en souriant',
     bubbleTailSide: 'left',
@@ -106,3 +111,10 @@ export const DOMAINS: DomainDefinition[] = [
 export function getDomainById(id: string): DomainDefinition | undefined {
   return DOMAINS.find((d) => d.id === id);
 }
+```[cite: 17, 18]
+
+### Étapes rapides
+* Remplace le contenu de `src/data/domains.ts` sur GitHub par ce code et valide sur `main`[cite: 13, 18].
+* Attends la coche verte dans l'onglet **Actions**, puis fais **Ctrl + Shift + R** sur le site Plume CM2[cite: 13, 16].
+
+Est-ce que les 5 images des domaines s'affichent bien après ça, ou y a-t-il d'autres images ailleurs sur le site qui manquent encore ?
