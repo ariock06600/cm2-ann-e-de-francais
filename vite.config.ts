@@ -4,8 +4,11 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+const GH_PAGES_BASE = '/cm2-ann-e-de-francais/';
+
 export default defineConfig(() => {
   return {
+    base: GH_PAGES_BASE,
     plugins: [
       react(),
       tailwindcss(),
@@ -27,8 +30,23 @@ export default defineConfig(() => {
           }
         },
       },
+      {
+        name: 'fix-gh-pages-asset-paths',
+        apply: 'build',
+        generateBundle(_options, bundle) {
+          const baseNoSlash = GH_PAGES_BASE.slice(1);
+          for (const file of Object.values(bundle)) {
+            if (file.type === 'chunk') {
+              file.code = file.code
+                .replace(/(['"])\/(src\/assets\/[^'"]+)\1/g, `$1${baseNoSlash}$2$1`)
+                .replace(/(['"])\/(assets\/aistudio\/[^'"]+)\1/g, `$1${baseNoSlash}$2$1`);
+            }
+          }
+        },
+      },
     ],
     resolve: {
+      dedupe: ['react', 'react-dom'],
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
